@@ -1,1 +1,1 @@
-This is a second commit changes.
+Welcome to the gitbookTest2 wiki!
